@@ -14,3 +14,8 @@ Juego clásico de **Snake** embebido en **Streamlit** mediante `streamlit.compon
 ## Ejecución en local
 ```bash
 python -m streamlit run app.py
+
+## Ejecucion remoto 
+https://share.streamlit.io/
+https://bpkpgqdtpfnmbvuujv77ys.streamlit.app/
+
