@@ -10,7 +10,7 @@ st.set_page_config(
 if "best_score" not in st.session_state:
     st.session_state.best_score = 0
 
-st.title("🐍 Snake Attak")
+st.title("🐍 Snake Attak: Maria & Bel.la Charles ")
 st.caption("Haz clic dentro del tablero y usa las flechas del teclado para moverte.")
 
 with st.sidebar:
